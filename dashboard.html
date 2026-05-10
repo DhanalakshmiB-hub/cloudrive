@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ClouDrive - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+    <h2>☁️ ClouDrive</h2>
+    <div>
+        <span id="welcome"></span>
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<div class="container">
+    <div class="card">
+        <h3>Upload File</h3>
+        <input type="file" id="fileInput">
+        <button onclick="uploadFile()">⬆ Upload</button>
+        <p id="upload-msg" class="msg"></p>
+    </div>
+
+    <div class="card">
+        <h3>My Files</h3>
+        <table id="fileTable">
+            <thead>
+                <tr>
+                    <th>File Name</th>
+                    <th>Size</th>
+                    <th>Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="fileList"></tbody>
+        </table>
+        <p id="empty-msg">No files uploaded yet.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

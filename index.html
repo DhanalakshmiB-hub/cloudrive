@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ClouDrive - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+    <h1>☁️ ClouDrive</h1>
+    <p>Your personal cloud storage</p>
+    <div class="toggle">
+        <button onclick="show('login')" id="btn-login" class="active">Login</button>
+        <button onclick="show('register')" id="btn-register">Register</button>
+    </div>
+    <div id="login">
+        <input type="text" id="l-user" placeholder="Username">
+        <input type="password" id="l-pass" placeholder="Password">
+        <button class="submit" onclick="login()">Login</button>
+    </div>
+    <div id="register" style="display:none">
+        <input type="text" id="r-user" placeholder="Username">
+        <input type="password" id="r-pass" placeholder="Password">
+        <button class="submit" onclick="register()">Register</button>
+    </div>
+    <p id="msg" class="msg"></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
